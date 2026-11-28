@@ -1103,7 +1103,7 @@
 
 .exp-title-row {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 0.72rem;
   min-inline-size: 0;
   flex: 1 1 15rem;
@@ -1114,9 +1114,9 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  inline-size: 2.85rem;
-  block-size: 2.85rem;
-  padding: 0.25rem;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  padding: 0.22rem;
   border-radius: 10px;
   background-color: #ffffff;
   border: 1px solid var(--border);
