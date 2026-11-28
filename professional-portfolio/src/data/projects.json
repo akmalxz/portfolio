@@ -41,7 +41,7 @@
     "title": "Plan-AI Hackathon 2026",
     "subtitle": "Geospatial RAG & Urban Sprawl Forecasting",
     "period": "Aug 2026",
-    "summary": "End-to-end geospatial intelligence pipeline combining satellite imagery, local 32B LLM legal auditing, and predictive 2030 urban sprawl forecasts.",
+    "summary": "End-to-end geospatial intelligence pipeline extracting Sentinel-2 and OSM ecological metrics, auditing spatial zoning compliance via ChromaDB + a local 32B LLM, and projecting 2030 urban sprawl in React.",
     "metrics": [
       { "value": "32B", "label": "param local LLM" },
       { "value": "2030", "label": "sprawl forecast" },
@@ -110,7 +110,7 @@
     "title": "Banci Ekonomi (BE) Publication Automation",
     "subtitle": "Statistical Publication Pipeline · DOSM",
     "period": "Nov 2025",
-    "summary": "Automated multi-stage statistical publication pipeline that compressed multi-day manual data workflows into minutes with 100% statistical accuracy.",
+    "summary": "Automated multi-stage statistical publication pipeline running Pandas schema checks, cross-tabulation aggregation, and 100% totals reconciliation—turning multi-day manual DOSM census workflows into minutes.",
     "metrics": [
       { "value": "90%", "label": "less processing time" },
       { "value": "100%", "label": "totals preserved" }

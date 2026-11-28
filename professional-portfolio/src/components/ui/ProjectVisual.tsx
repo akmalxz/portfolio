@@ -129,6 +129,17 @@ export function ProjectVisual({ projectId, compact = false, expanded = false }: 
                 <span className="pv-audit-line">2030 Sprawl: +14%</span>
               </div>
             </div>
+            <div className="pv-mini-kpis">
+              <span>
+                <strong>NDVI</strong> 0.41
+              </span>
+              <span>
+                <strong>Zone</strong> Mixed
+              </span>
+              <span>
+                <strong>RAG</strong> Cited
+              </span>
+            </div>
             <div className="pv-window-footer">
               <span>Sentinel-2 + OSM</span>
               <span>ChromaDB RAG</span>
@@ -181,6 +192,22 @@ export function ProjectVisual({ projectId, compact = false, expanded = false }: 
               </span>
               <span className="pv-arrow">→</span>
               <span className="pv-dag-step is-accent">Release ✓</span>
+            </div>
+            <div className="pv-table-rows">
+              <div className="pv-table-row">
+                <span className="pv-row-name">Totals</span>
+                <span className="pv-bar-track">
+                  <span className="pv-bar-fill is-emerald" style={{ width: '100%' }} />
+                </span>
+                <span className="pv-row-val">100%</span>
+              </div>
+              <div className="pv-table-row">
+                <span className="pv-row-name">Schema</span>
+                <span className="pv-bar-track">
+                  <span className="pv-bar-fill is-accent" style={{ width: '100%' }} />
+                </span>
+                <span className="pv-row-val">48/48</span>
+              </div>
             </div>
             <div className="pv-window-footer">
               <span>Run: 4m 12s (-90%)</span>
