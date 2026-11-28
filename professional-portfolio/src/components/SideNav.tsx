@@ -10,7 +10,7 @@ const NAV_ITEMS = [
   { id: 'connect', label: 'Connect' },
 ] as const;
 
-const ROOM_URL = 'https://akmalxz.github.io/portfolio/';
+const ROOM_URL = './3d/';
 
 function formatMalaysiaTime(): string {
   try {

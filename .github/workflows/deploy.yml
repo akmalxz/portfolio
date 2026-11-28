@@ -44,9 +44,9 @@ jobs:
       - name: Assemble combined Pages output
         run: |
           rm -rf dist_pages
-          mkdir -p dist_pages/pro
-          cp -r 3d-bedroom/dist/* dist_pages/
-          cp -r professional-portfolio/dist/* dist_pages/pro/
+          mkdir -p dist_pages/3d
+          cp -r professional-portfolio/dist/* dist_pages/
+          cp -r 3d-bedroom/dist/* dist_pages/3d/
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

@@ -70,6 +70,11 @@ export function HeroBento({ copied, onCopyEmail }: HeroBentoProps) {
               <span>LinkedIn</span>
               <ArrowUpRight size={14} strokeWidth={1.75} aria-hidden="true" />
             </a>
+
+            <a className="action-pill" href="./3d/" target="_blank" rel="noreferrer">
+              <span>3D Room</span>
+              <ArrowUpRight size={14} strokeWidth={1.75} aria-hidden="true" />
+            </a>
           </div>
 
           <span className="sr-only" aria-live="polite">
