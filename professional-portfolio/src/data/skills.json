@@ -6,8 +6,7 @@
   "status": "NBDAC, DOSM · MSc IT (UiTM)",
   "aboutHeading": "About & Technical Skills",
   "aboutBody": [
-    "I build automated Dagster ETL pipelines, high-speed PostgreSQL warehouses, and interactive geospatial analytics apps.",
-    "At NBDAC (DOSM), I turn multi-million-row national datasets into reliable data products and grounded LLM/RAG assistants."
+    "I design end-to-end data pipelines across Python, SQL, and GeoPandas to turn raw, unstructured feeds into analytics-ready warehouses. I pair those backends with TypeScript/React interfaces and LLM workflows built for reliable querying."
   ],
   "skillGroups": [
     {
