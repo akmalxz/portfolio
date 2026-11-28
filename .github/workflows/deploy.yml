@@ -29,12 +29,24 @@ jobs:
         with:
           node-version: 20
           cache: 'npm'
+          cache-dependency-path: |
+            3d-bedroom/package-lock.json
+            professional-portfolio/package-lock.json
 
-      - name: Install dependencies
-        run: npm ci
+      - name: Install & Build 3D Bedroom
+        working-directory: ./3d-bedroom
+        run: npm ci && npm run build
 
-      - name: Build
-        run: npm run build
+      - name: Install & Build Professional Portfolio
+        working-directory: ./professional-portfolio
+        run: npm ci && npm run build
+
+      - name: Assemble combined Pages output
+        run: |
+          rm -rf dist_pages
+          mkdir -p dist_pages/pro
+          cp -r 3d-bedroom/dist/* dist_pages/
+          cp -r professional-portfolio/dist/* dist_pages/pro/
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
@@ -42,7 +54,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './dist'
+          path: './dist_pages'
 
       - name: Deploy to GitHub Pages
         id: deployment

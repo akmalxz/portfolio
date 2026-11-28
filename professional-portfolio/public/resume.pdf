@@ -1,0 +1,88 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 7199 >>
+stream
+BT /F2 15.5 Tf 0.060 0.090 0.160 rg 46 800 Td (Muhammad Akmal Hakim Ahmad Asmawi) Tj ET
+BT /F1 8.4 Tf 0.300 0.350 0.440 rg 46 783 Td (Data Engineer & AI Developer  |  muhammadakmal2490@gmail.com  |  https://www.linkedin.com/in/m-akmal-hakim/) Tj ET
+0.85 0.88 0.92 RG 0.6 w 46 774 m 549 774 l S
+BT /F2 9.2 Tf 0.150 0.390 0.920 rg 46 761 Td (SUMMARY) Tj ET
+BT /F1 8.3 Tf 0.200 0.250 0.330 rg 46 749 Td (Data Engineer and AI Developer specializing in Python-driven ETL orchestration, geospatial) Tj ET
+BT /F1 8.3 Tf 0.200 0.250 0.330 rg 46 738.5 Td (analytics, and scalable system architecture.) Tj ET
+BT /F1 8.3 Tf 0.200 0.250 0.330 rg 46 728.0 Td (Bridges the gap between raw data and actionable insights by engineering pipelines and) Tj ET
+BT /F1 8.3 Tf 0.200 0.250 0.330 rg 46 717.5 Td (high-performance portals and systems. Experienced in integrating LLMs and machine learning to) Tj ET
+BT /F1 8.3 Tf 0.200 0.250 0.330 rg 46 707.0 Td (automate complex workflows and deliver agentic business intelligence.) Tj ET
+BT /F2 9.2 Tf 0.150 0.390 0.920 rg 46 693.5 Td (EXPERIENCE) Tj ET
+BT /F2 8.7 Tf 0.060 0.090 0.160 rg 46 681.5 Td (Personel MySTEP - Data Engineer & AI Developer - National Big Data Analytic Centre \(NBDAC\), DOSM \(Apr 2025 - Current\)) Tj ET
+BT /F1 8.0 Tf 0.250 0.300 0.390 rg 52 671.0 Td (- Architected automated ETL pipelines and processes via Dagster.) Tj ET
+BT /F1 8.0 Tf 0.250 0.300 0.390 rg 52 661.0 Td (- Achieved a 95% success rate extracting 10,000+ weekly records.) Tj ET
+BT /F1 8.0 Tf 0.250 0.300 0.390 rg 52 651.0 Td (- Managed a centralized data repository, eliminating 40+ hours of manual processing monthly.) Tj ET
+BT /F2 8.7 Tf 0.060 0.090 0.160 rg 46 639.0 Td (Researcher - Universiti Teknologi PETRONAS \(UTP\) \(Nov 2024 - Apr 2025\)) Tj ET
+BT /F1 8.0 Tf 0.250 0.300 0.390 rg 52 628.5 Td (- Conducted quantitative research on digital learning trends across 5,000 secondary datasets.) Tj ET
+BT /F1 8.0 Tf 0.250 0.300 0.390 rg 52 618.5 Td (- Designed custom Python methodologies to evaluate complex MOOC datasets.) Tj ET
+BT /F1 8.0 Tf 0.250 0.300 0.390 rg 52 608.5 Td (- Developed and trained machine learning models including Random Forest and K-Means clustering.) Tj ET
+BT /F2 9.2 Tf 0.150 0.390 0.920 rg 46 596.5 Td (SELECTED SYSTEMS & PROJECTS) Tj ET
+BT /F2 8.4 Tf 0.060 0.090 0.160 rg 46 584.5 Td (Demographics Profiling Dashboard \(Oct 2026\) | 22M+ records indexed, <300ms API latency, 40% faster SQL) Tj ET
+BT /F1 7.9 Tf 0.250 0.300 0.390 rg 52 574.5 Td (High-throughput national demographics analytics platform serving 22M+ records with sub-300ms API) Tj ET
+BT /F1 7.9 Tf 0.250 0.300 0.390 rg 52 564.9 Td (latency and rapid AI data filtering.) Tj ET
+BT /F2 8.4 Tf 0.060 0.090 0.160 rg 46 553.3 Td (Plan-AI Hackathon 2026 \(Aug 2026\) | 32B param local LLM, 2030 sprawl forecast, RAG legal auditing) Tj ET
+BT /F1 7.9 Tf 0.250 0.300 0.390 rg 52 543.3 Td (End-to-end geospatial intelligence pipeline combining satellite imagery, local 32B LLM legal) Tj ET
+BT /F1 7.9 Tf 0.250 0.300 0.390 rg 52 533.6999999999999 Td (auditing, and predictive 2030 urban sprawl forecasts.) Tj ET
+BT /F2 8.4 Tf 0.060 0.090 0.160 rg 46 522.0999999999999 Td (AI Chatbot \(RAG\) \(Mar 2026\) | Hours -> secs report retrieval, 100% data integrity) Tj ET
+BT /F1 7.9 Tf 0.250 0.300 0.390 rg 52 512.0999999999999 Td (Enterprise conversational analytics assistant enabling stakeholders to query complex databases) Tj ET
+BT /F1 7.9 Tf 0.250 0.300 0.390 rg 52 502.4999999999999 Td (and generate visual insights with zero hallucinations.) Tj ET
+BT /F2 8.4 Tf 0.060 0.090 0.160 rg 46 490.89999999999986 Td (Banci Ekonomi \(BE\) Publication Automation \(Nov 2025\) | 90% less processing time, 100% totals preserved) Tj ET
+BT /F1 7.9 Tf 0.250 0.300 0.390 rg 52 480.89999999999986 Td (Automated multi-stage statistical publication pipeline that compressed multi-day manual data) Tj ET
+BT /F1 7.9 Tf 0.250 0.300 0.390 rg 52 471.29999999999984 Td (workflows into minutes with 100% statistical accuracy.) Tj ET
+BT /F2 8.4 Tf 0.060 0.090 0.160 rg 46 459.6999999999998 Td (Datathon 2025 Judging System \(MDIT x DOSM\) \(Aug 2025\) | Real-time live leaderboard, 0 race conditions) Tj ET
+BT /F1 7.9 Tf 0.250 0.300 0.390 rg 52 449.6999999999998 Td (Concurrency-safe real-time scoring architecture synchronizing multi-judge evaluations into an) Tj ET
+BT /F1 7.9 Tf 0.250 0.300 0.390 rg 52 440.0999999999998 Td (instant, race-condition-free live leaderboard.) Tj ET
+BT /F2 8.4 Tf 0.060 0.090 0.160 rg 46 428.4999999999998 Td (Radar Kemiskinan Subnasional \(Nov 2026\) | 613 DUN & Parlimen, 4 Action Archetypes, 31.1k OSM POIs Joined) Tj ET
+BT /F1 7.9 Tf 0.250 0.300 0.390 rg 52 418.4999999999998 Td (Fuses DOSM MySubNasional administrative records \(247,062 eKasih entries and MSME sector/size) Tj ET
+BT /F1 7.9 Tf 0.250 0.300 0.390 rg 52 408.89999999999975 Td (data\), OpenDOSM HIES poverty & median income feeds, and 31,122 OpenStreetMap POIs across all 613) Tj ET
+BT /F1 7.9 Tf 0.250 0.300 0.390 rg 52 399.2999999999997 Td (Malaysian DUN and WP Parlimen boundaries. Replaces one-size-fits-all reporting with MAD Z-Score) Tj ET
+BT /F1 7.9 Tf 0.250 0.300 0.390 rg 52 389.6999999999997 Td (anomaly detection and 4-archetype intervention targeting \(148 / 82 / 77 / 306\), deployed as a) Tj ET
+BT /F1 7.9 Tf 0.250 0.300 0.390 rg 52 380.0999999999997 Td (static React/Vite app on Netlify.) Tj ET
+BT /F2 9.2 Tf 0.150 0.390 0.920 rg 46 368.49999999999966 Td (EDUCATION) Tj ET
+BT /F2 8.2 Tf 0.060 0.090 0.160 rg 46 356.49999999999966 Td (Master of Science \(Information Technology\) - Universiti Teknologi MARA \(UiTM\) \(Oct 2024 - Feb 2026\) | Passed with minimal correction) Tj ET
+BT /F2 8.2 Tf 0.060 0.090 0.160 rg 46 345.99999999999966 Td (Bachelor of Computer Science \(Hons.\) - Universiti Teknologi MARA \(UiTM\) \(Oct 2020 - Jan 2024\) | CGPA: 3.48) Tj ET
+BT /F2 9.2 Tf 0.150 0.390 0.920 rg 46 333.49999999999966 Td (TECHNICAL SKILLS) Tj ET
+BT /F1 8.0 Tf 0.220 0.270 0.360 rg 46 321.49999999999966 Td (Data Engineering & ETL: Python \(Pandas, GeoPandas, Playwright, Selenium\), SQL, Dagster, PostgreSQL) Tj ET
+BT /F1 8.0 Tf 0.220 0.270 0.360 rg 46 311.49999999999966 Td (AI & Machine Learning: Google Gemini API, Local LLMs & ChromaDB RAG, Scikit-Learn \(DBSCAN, Random) Tj ET
+BT /F1 8.0 Tf 0.220 0.270 0.360 rg 46 301.49999999999966 Td (Forest, K-Means, TF-IDF\)) Tj ET
+BT /F1 8.0 Tf 0.220 0.270 0.360 rg 46 291.49999999999966 Td (Web Development: React, FastAPI, JavaScript, HTML5 & CSS3, Bootstrap 5, PHP, Firebase) Tj ET
+BT /F1 8.0 Tf 0.220 0.270 0.360 rg 46 281.49999999999966 Td (Visualisation & Languages: Tableau, Power BI, English, Bahasa Malaysia) Tj ET
+BT /F2 9.2 Tf 0.150 0.390 0.920 rg 46 269.49999999999966 Td (SELECTED PUBLICATIONS & REFERENCES) Tj ET
+BT /F1 8.0 Tf 0.250 0.300 0.390 rg 46 257.49999999999966 Td (6 peer-reviewed journal & conference papers \(IEEE Xplore, AiDAS, JOIN, EAI\).) Tj ET
+BT /F1 7.9 Tf 0.250 0.300 0.390 rg 46 246.99999999999966 Td (References: Ts. Noradilah Adnan \(Penolong Pengarah, noradilah.adnan@dosm.gov.my\) | Ts. Dr. Pradeep) Tj ET
+BT /F1 7.9 Tf 0.250 0.300 0.390 rg 46 236.99999999999966 Td (Isawasan \(Master Supervisor, pradeep@uitm.edu.my\)) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+7647
+%%EOF

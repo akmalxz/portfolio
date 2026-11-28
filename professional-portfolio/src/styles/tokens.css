@@ -1,0 +1,48 @@
+:root {
+  color-scheme: light;
+
+  /* Ultra-Subtle Cool Slate / Ice Bento Palette */
+  --canvas: #f8fafc;
+  --surface: rgba(255, 255, 255, 0.62);
+  --surface-solid: #ffffff;
+  --surface-hover: #ffffff;
+  --surface-subtle: rgba(15, 23, 42, 0.032);
+  --surface-backdrop: rgba(248, 250, 252, 0.88);
+
+  --ink: #0f172a;
+  --ink-secondary: #475569;
+  --ink-muted: #55657d;
+
+  --border: rgba(15, 23, 42, 0.045);
+  --border-strong: rgba(15, 23, 42, 0.095);
+
+  --shadow-tile: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --shadow-tile-hover: inset 0 1px 0 rgba(255, 255, 255, 1), 0 4px 16px rgba(15, 23, 42, 0.045);
+
+  --accent: #2563eb;
+  --accent-soft: rgba(37, 99, 235, 0.09);
+  --accent-blink: rgba(37, 99, 235, 0.18);
+  --status-ok: #059669;
+  --status-ok-soft: rgba(5, 150, 105, 0.14);
+
+  /* Typography */
+  --font-sans: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Golden Ratio (1.618) Modular Type Scale (half-steps via √1.618 ≈ 1.272) */
+  --phi: 1.618;
+  --phi-half: 1.272;
+  --type-base: 0.9375rem;
+  --type-sm: calc(var(--type-base) / var(--phi-half));
+  --type-md: calc(var(--type-base) * var(--phi-half));
+  --type-lg: calc(var(--type-base) * var(--phi));
+  --type-xl: calc(var(--type-lg) * var(--phi-half));
+
+  /* Bento Grid Geometry */
+  --container: 68rem;
+  --gutter: clamp(1rem, 3.5vw, 2rem);
+  --bento-gap: 1rem;
+  --radius-tile: 20px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+}

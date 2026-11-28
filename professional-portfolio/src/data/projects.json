@@ -1,0 +1,208 @@
+[
+  {
+    "id": "proj-demographics",
+    "category": "project",
+    "spineTitle": "Demographics 22.3M",
+    "title": "Demographics Profiling Dashboard",
+    "subtitle": "National Demographics & Domestic Mobility Engine · FastAPI, PostgreSQL & React",
+    "period": "Oct – Nov 2026",
+    "summary": "High-performance national demographics platform analyzing 22.3M+ population records across 800+ administrative zones with sub-50ms rollups, 16×16 state mobility matrices, and socioeconomic aid cross-matching.",
+    "metrics": [
+      { "value": "22.3M+", "label": "records analyzed" },
+      { "value": "<50ms", "label": "rollup latency" },
+      { "value": "16 × 16", "label": "state mobility matrix" }
+    ],
+    "pipeline": [
+      { "stage": "Ingestion", "detail": "Monthly MDB & GIS" },
+      { "stage": "Aggregation", "detail": "Dimensional Rollups" },
+      { "stage": "Correlation", "detail": "Cross-Registry Match" },
+      { "stage": "Serving", "detail": "AsyncPG & TileMap UI" }
+    ],
+    "tradeoff": {
+      "bottleneck": "Dynamic runtime joining of multi-million-row locality aggregates across hierarchical administrative boundaries caused high query latency and connection pool starvation.",
+      "decision": "Designed composite covering indexes (lokaliti_id, dimensi INCLUDE nilai, jumlah) with pre-aggregated regional materialized views and state partition pruning, driving query latency below 50ms."
+    },
+    "highlights": [
+      "Multi-Dimensional Demographics Engine: Query and visualize 22.3M+ national records partitioned across ethnicity, gender, population categories (civilian, uniformed services, overseas), OKU status, and fine-grained age cohorts (including 18–20 youth segments).",
+      "Domestic State Mobility Matrix: Decoded state-of-birth origin codes to build an interactive 16×16 origin-to-residence migration heatmap with server-side paginated drill-down and CSV export.",
+      "Socioeconomic Aid Integration: Cross-matched demographic registries with Sumbangan Tunai Rahmah (STR) household assistance records to surface welfare coverage across regional corridors.",
+      "Asynchronous Spatial Streaming: Engineered resilient async database pipelines using SQLAlchemy 2.0 AsyncIO and asyncpg with memory/disk caching, TanStack Query, and interactive TileMaps for zero-stall analytics."
+    ],
+    "tags": ["FastAPI", "PostgreSQL", "React", "Geospatial GIS", "TanStack Query", "Tailwind CSS"],
+    "tone": "cobalt",
+    "height": "tall",
+    "thickness": "regular",
+    "callNumber": "PRJ·01"
+  },
+  {
+    "id": "proj-plan-ai",
+    "category": "project",
+    "spineTitle": "Plan-AI 2026",
+    "title": "Plan-AI Hackathon 2026",
+    "subtitle": "Geospatial RAG & Urban Sprawl Forecasting",
+    "period": "Aug 2026",
+    "summary": "End-to-end geospatial intelligence pipeline combining satellite imagery, local 32B LLM legal auditing, and predictive 2030 urban sprawl forecasts.",
+    "metrics": [
+      { "value": "32B", "label": "param local LLM" },
+      { "value": "2030", "label": "sprawl forecast" },
+      { "value": "RAG", "label": "legal auditing" }
+    ],
+    "pipeline": [
+      { "stage": "Sentinel-2 + OSM", "detail": "Satellite & Vector APIs" },
+      { "stage": "Python Geo-ETL", "detail": "Ecological Metric Compute" },
+      { "stage": "ChromaDB + 32B LLM", "detail": "Spatial Legal RAG Audit" },
+      { "stage": "React Forecast UI", "detail": "2030 Urban Sprawl Map" }
+    ],
+    "tradeoff": {
+      "bottleneck": "Manual legal auditing of satellite land-use data could not scale or project long-horizon urban sprawl.",
+      "decision": "Coupled Sentinel-2 and OSM spatial pipelines with a local 32B-parameter LLM over ChromaDB RAG to autonomously audit compliance and forecast 2030 sprawl."
+    },
+    "highlights": [
+      "Engineered a Python pipeline processing Sentinel-2 imagery and live OSM APIs to compute ecological metrics.",
+      "Built a ChromaDB RAG system integrating a 32B-parameter local LLM to autonomously audit spatial legal compliance.",
+      "Architected automated JSON reports and predictive 2030 urban sprawl forecasts delivered to a React dashboard."
+    ],
+    "tags": ["Python", "Sentinel-2", "OSM API", "ChromaDB RAG", "32B Local LLM", "React"],
+    "tone": "teal",
+    "height": "medium",
+    "thickness": "thick",
+    "callNumber": "PRJ·02"
+  },
+  {
+    "id": "proj-rag-chatbot",
+    "category": "project",
+    "spineTitle": "AI Chatbot (RAG)",
+    "title": "AI Chatbot (RAG)",
+    "subtitle": "Enterprise Intelligence Portal · Gemini 2.5 Pro & Headless Sheets CMS",
+    "period": "Apr – Nov 2026",
+    "summary": "Enterprise intelligence portal pairing a headless 3-tab Google Sheets CMS with a Gemini 2.5 Pro assistant, serverless RAM caching, aggregate-aware pre-filtering, zero-token FAQ bypass, and on-demand Recharts generation.",
+    "metrics": [
+      { "value": "0ms", "label": "RAM cache hit" },
+      { "value": "25 rows", "label": "35k char AI cap" },
+      { "value": "4", "label": "live AI contexts" }
+    ],
+    "pipeline": [
+      { "stage": "Sheets CMS", "detail": "3-Tab Relational Stitch" },
+      { "stage": "Edge & RAM", "detail": "10m–1h Deduped Cache" },
+      { "stage": "Pre-Filter", "detail": "Aggregates + Top-25 Rows" },
+      { "stage": "Gemini 2.5", "detail": "Strict JSON + Recharts" }
+    ],
+    "tradeoff": {
+      "bottleneck": "Sending raw Google Sheets datasets (>500 records) directly to Gemini caused token bloat and rate-limit latency, while naive top-3 row slicing broke aggregate and total queries.",
+      "decision": "Paired a serverless in-memory RAM cache with in-flight deduplication and a deterministic pre-filter (dataFilter.cjs) that computes exact numeric/categorical summaries across all matched records while capping raw context at 25 rows (35k chars) and bypassing Gemini entirely via FAQ_Direct."
+    },
+    "highlights": [
+      "Headless 3-Tab Google Sheets CMS: get-strategik.cjs stitches Bahagian_Utama, Sub_Tabs, and Collection_Files into dynamic routes (/strategik/:id), while StrategikBahagian.tsx auto-groups flat files into Slides, Videos, and PDFs alongside Power BI embeds.",
+      "Schema-Enforced Gemini 2.5 Pro Assistant: Dual responseSchema enforcement separates structured Q&A (analisis_dalaman, jawapan_ui, status_analitik) from [BINA_CARTA] chart payloads (bar/pie/line) rendered with Recharts and PNG export (html-to-image).",
+      "Admin Governance & Observability Loop: chat.cjs injects FAQ_Corrections into prompts, short-circuits exact FAQ_Direct matches at 0 tokens, and logs every turn plus token/latency telemetry in parallel to Conversation_Log_v2 and System_Log_v2.",
+      "Multi-Layer Caching & Security: Shared googleSheets.cjs and security.cjs modules provide 10-min RAM caching with stale-while-revalidate CDN headers, React Query client deduplication (15m staleTime), origin-allowlist CORS, and per-IP sliding-window rate limiting (20 req/min on chat)."
+    ],
+    "tags": ["Gemini 2.5 Pro", "Google Sheets CMS", "Netlify Functions", "React 18", "TypeScript", "Recharts"],
+    "tone": "indigo",
+    "height": "tall",
+    "thickness": "regular",
+    "callNumber": "PRJ·03"
+  },
+  {
+    "id": "proj-banci-ekonomi",
+    "category": "project",
+    "spineTitle": "Banci Ekonomi",
+    "title": "Banci Ekonomi (BE) Publication Automation",
+    "subtitle": "Statistical Publication Pipeline · DOSM",
+    "period": "Nov 2025",
+    "summary": "Automated multi-stage statistical publication pipeline that compressed multi-day manual data workflows into minutes with 100% statistical accuracy.",
+    "metrics": [
+      { "value": "90%", "label": "less processing time" },
+      { "value": "100%", "label": "totals preserved" }
+    ],
+    "pipeline": [
+      { "stage": "Raw Survey Feeds", "detail": "Multi-Stage DOSM Inputs" },
+      { "stage": "Pandas Cleansing", "detail": "Automated Schema Checks" },
+      { "stage": "Reconciliation Gate", "detail": "100% Totals Validation" },
+      { "stage": "Publication Output", "detail": "90% Faster Release" }
+    ],
+    "tradeoff": {
+      "bottleneck": "Multi-day manual spreadsheet cleaning and cross-tabulation risked human error across national economic census tables.",
+      "decision": "Automated end-to-end cleaning, validation, and aggregation in Python/Pandas — slashing processing time by 90% while preserving 100% of statistical totals."
+    },
+    "highlights": [
+      "Led automation of a multi-stage statistical publication pipeline including cleaning, validation, and aggregation.",
+      "Slashed publication processing time by up to 90%.",
+      "Transformed multi-day manual tasks into minutes while preserving 100% of statistical totals."
+    ],
+    "tags": ["Python", "Pandas", "ETL Automation", "Data Validation"],
+    "tone": "ice",
+    "height": "short",
+    "thickness": "thin",
+    "callNumber": "PRJ·04"
+  },
+  {
+    "id": "proj-datathon-judging",
+    "category": "project",
+    "spineTitle": "Datathon Judging",
+    "title": "Datathon 2025 Judging System (MDIT x DOSM)",
+    "subtitle": "Real-Time Concurrent Evaluation & Leaderboard Platform",
+    "period": "Aug 2025",
+    "summary": "Concurrency-safe real-time scoring architecture synchronizing multi-judge evaluations into an instant, race-condition-free live leaderboard.",
+    "metrics": [
+      { "value": "Real-time", "label": "live leaderboard" },
+      { "value": "0", "label": "race conditions" }
+    ],
+    "pipeline": [
+      { "stage": "Multi-Judge Inputs", "detail": "Concurrent Score Submits" },
+      { "stage": "LockService Mutex", "detail": "Race-Condition Guard" },
+      { "stage": "Auto-Tabulation", "detail": "Atomic Score Pipeline" },
+      { "stage": "Live Leaderboard", "detail": "Zero-Error Sync UI" }
+    ],
+    "tradeoff": {
+      "bottleneck": "Simultaneous score submissions from multiple judges caused database write collisions and stale leaderboard states.",
+      "decision": "Enforced mutex serialization via LockService around atomic score tabulation — eliminating race conditions for an instant, zero-error live leaderboard."
+    },
+    "highlights": [
+      "Served as Lead Developer in architecting a real-time scoring system for MDIT x DOSM.",
+      "Engineered pipelines to process concurrent evaluations from multiple judges, ensuring seamless real-time data synchronization.",
+      "Utilized LockService to prevent database race conditions, completely automating score tabulation to deliver an instant, error-free leaderboard."
+    ],
+    "tags": ["Real-Time Sync", "Concurrency Control", "LockService", "JavaScript"],
+    "tone": "violet",
+    "height": "medium",
+    "thickness": "regular",
+    "callNumber": "PRJ·05"
+  },
+  {
+    "id": "proj-subnasional-radar",
+    "category": "project",
+    "spineTitle": "Subnasional Radar",
+    "title": "Radar Kemiskinan Subnasional",
+    "subtitle": "Geospatial Poverty & Socioeconomic Analytics · FastAPI & React",
+    "period": "Nov 2026",
+    "summary": "Subnasional geospatial poverty platform fusing DOSM, OpenDOSM, and 31,122 OSM POIs across all 613 DUN and Parlimen boundaries with 4-archetype MAD Z-Score targeting.",
+    "metrics": [
+      { "value": "613", "label": "DUN & Parlimen" },
+      { "value": "4", "label": "Action Archetypes" },
+      { "value": "31.1k", "label": "OSM POIs Joined" }
+    ],
+    "pipeline": [
+      { "stage": "Ingest", "detail": "Excel & OpenDOSM" },
+      { "stage": "Spatial Join", "detail": "31.1k OSM POIs" },
+      { "stage": "Score & Classify", "detail": "MAD-Z & Medians" },
+      { "stage": "Static Publish", "detail": "2MB JSON & React" }
+    ],
+    "tradeoff": {
+      "bottleneck": "Merging multi-sheet DOSM Excel workbooks, live OpenDOSM CSVs, and polygon-level GeoJSON/POI aggregations requires a Python runtime and ~10s per cold build, making free serverless cold starts sluggish.",
+      "decision": "Pre-compile the deterministic pipeline into a 2.0 MB overview.json snapshot and move CSV filtering/export to client-side UTF-8 BOM generation, allowing instant CDN hosting on Netlify while keeping local FastAPI /api/overview fallback in dev."
+    },
+    "highlights": [
+      "Cross-Source Entity Alignment: Unified 600 state DUNs and 13 Federal Territory Parlimens (613 / 613 matched) across MySubNasional Excel sheets, OpenDOSM HIES (2022–2024 poverty & median household income), and OpenStreetMap amenities.",
+      "Robust Anomaly & Archetype Engine: Applied state-grouped MAD Z-Scores (z ≥ +2.0) and national median splits (148 Kurang Peluang Ekonomi, 82 Banyak Perniagaan/Kemiskinan Tinggi, 77 Warga Emas, 306 Bawah Median) validated against independent HIES, transit, and bank/ATM metrics.",
+      "Interactive Geospatial & Quadrant UI: Built custom SVG GeoJSON choropleths across 6 analytical lenses (including Pendapatan Median and Trend 2023–2025), a Recharts quadrant scatter plot, and a sortable priority table with in-browser CSV export.",
+      "Zero-Backend Static Portability: Eliminated production server dependencies via netlify.toml + overview.json bundling, passing tsc -b && vite build and pytest pipeline integrity checks."
+    ],
+    "tags": ["Geospatial", "Python", "React", "TypeScript", "FastAPI", "Recharts"],
+    "liveUrl": "https://subnasional-poverty.netlify.app/",
+    "tone": "teal",
+    "height": "tall",
+    "thickness": "thick",
+    "callNumber": "PRJ·06"
+  }
+]

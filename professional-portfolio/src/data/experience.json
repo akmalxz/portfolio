@@ -1,0 +1,79 @@
+[
+  {
+    "id": "exp-nbdac-dosm",
+    "category": "experience",
+    "spineTitle": "NBDAC · DOSM",
+    "title": "Personel MySTEP — Data Engineer & AI Developer",
+    "shortTitle": "Personel MySTEP",
+    "subtitle": "National Big Data Analytic Centre (NBDAC), DOSM",
+    "shortSubtitle": "NBDAC, DOSM",
+    "period": "Apr 2025 – Current",
+    "logoUrl": "./logos/jata-dosm.png",
+    "summary": "Architecting national-scale Dagster ETL pipelines and a 3-layer PostgreSQL warehouse (4.18M+ raw listings → 517K curated records) with GeoPandas ADM1/ADM2 spatial joins, local Ollama LLM standardization, and Power BI / real-time analytics.",
+    "metrics": [
+      { "value": "4.18M+", "label": "listings scraped" },
+      { "value": "517K", "label": "curated records" },
+      { "value": "95%", "label": "extraction success" },
+      { "value": "40+ hrs", "label": "saved monthly" }
+    ],
+    "pipeline": [
+      { "stage": "Scrape", "detail": "5 Portals · Playwright & curl_cffi" },
+      { "stage": "Enrich", "detail": "GeoPandas ADM1/ADM2 + Ollama LLM" },
+      { "stage": "Curate", "detail": "4.18M → 920K → 517K SQL Dedupe" },
+      { "stage": "Serve", "detail": "PostgreSQL Warehouse & Power BI" }
+    ],
+    "tradeoff": {
+      "bottleneck": "Heterogeneous portal HTML, anti-bot blocks, and 7,618 noisy property_type strings caused frequent crawler drops and broken downstream joins.",
+      "decision": "Separated raw ingestion (rentals) from curated layers (rental_master → rental_data_clean), pairing checkpointed Playwright/curl_cffi crawlers with transactional PostgreSQL deduplication and GeoPandas polygon joins."
+    },
+    "highlights": [
+      "Resilient Multi-Portal Scraping: Built Dagster-scheduled crawlers across 5 Malaysian property portals (iProperty, PropertyGuru, Mudah, DurianProperty, LandProp) using Playwright, SeleniumBase, and curl_cffi with bot-evasion, checkpoint recovery, and Telegram/email failure sensors.",
+      "3-Tier Geospatial & LLM Enrichment: Mapped coordinates to Malaysian State (ADM1) and DOSM District (ADM2) GeoJSON polygons via GeoPandas (within + 2.5 km sjoin_nearest coastal fallback), backed by a local geocode cache and Ollama (llama3:8b) standardization.",
+      "3-Layer PostgreSQL Warehouse: Managed rentals (4.18M rows) → rental_master (920K rows) → rental_data_clean (517K rows) via SQLAlchemy Core bulk upserts, RBAC, and observability tables (pipeline_executions, data_quality_metrics, pipeline_errors).",
+      "Automated Data Quality Remediation: Eliminated 8,402 same-day duplicate ref_nums, collapsed 7,618 polluted property_type strings into 80 clean categories, and backfilled ref_num (100%), property_type (100%), and furnishing via cross-table joins and regex NLP.",
+      "National BI & LLM Workflows: Achieved a 95% weekly extraction success rate (10K+ weekly records), saved 40+ hours monthly, and built real-time PostgreSQL analytics dashboards (200K+ rows) with technical documentation."
+    ],
+    "tags": ["Dagster", "PostgreSQL", "GeoPandas", "Playwright", "SQLAlchemy", "Ollama"],
+    "tone": "charcoal",
+    "height": "tall",
+    "thickness": "thick",
+    "callNumber": "EXP·01"
+  },
+  {
+    "id": "exp-utp-researcher",
+    "category": "experience",
+    "spineTitle": "Researcher · UTP",
+    "title": "Researcher",
+    "shortTitle": "Researcher",
+    "subtitle": "Universiti Teknologi PETRONAS (UTP)",
+    "shortSubtitle": "UTP",
+    "period": "Nov 2024 – Apr 2025",
+    "logoUrl": "./logos/utp.jpg",
+    "summary": "Quantitative machine learning research on digital learning trends across large MOOC datasets, producing academic publications and grant proposals.",
+    "metrics": [
+      { "value": "5,000", "label": "datasets analysed" },
+      { "value": "2", "label": "papers & proposals" }
+    ],
+    "pipeline": [
+      { "stage": "5,000 MOOC Datasets", "detail": "Secondary Learning Logs" },
+      { "stage": "Python Feature Eng", "detail": "Custom Evaluation Pipeline" },
+      { "stage": "RF & K-Means ML", "detail": "Scikit-Learn Clustering" },
+      { "stage": "2 Papers & Grants", "detail": "Published Findings" }
+    ],
+    "tradeoff": {
+      "bottleneck": "High-dimensional learner behavior across 5,000 secondary MOOC datasets obscured completion and engagement drivers.",
+      "decision": "Combined unsupervised K-Means segmentation with Random Forest feature importance in Scikit-Learn — grounding 2 peer-reviewed publications and grant proposals."
+    },
+    "highlights": [
+      "Conducted quantitative research on digital learning trends across 5,000 secondary datasets.",
+      "Designed custom Python methodologies to evaluate complex MOOC datasets.",
+      "Developed and trained machine learning models including Random Forest and K-Means clustering.",
+      "Authored 2 academic papers and proposals, including grant funding."
+    ],
+    "tags": ["Python", "Scikit-Learn", "Random Forest", "K-Means", "Quantitative Research"],
+    "tone": "mint",
+    "height": "medium",
+    "thickness": "thick",
+    "callNumber": "EXP·02"
+  }
+]
