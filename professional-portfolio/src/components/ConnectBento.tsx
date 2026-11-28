@@ -6,8 +6,6 @@ export interface ConnectBentoProps {
   onCopyEmail: () => void;
 }
 
-const ROOM_URL = 'https://akmalxz.github.io/portfolio/';
-
 export function ConnectBento({ copied, onCopyEmail }: ConnectBentoProps) {
   return (
     <section
@@ -58,11 +56,6 @@ export function ConnectBento({ copied, onCopyEmail }: ConnectBentoProps) {
 
               <a className="action-pill" href={PROFILE.linkedin} target="_blank" rel="noreferrer">
                 <span>LinkedIn</span>
-                <ArrowUpRight size={14} strokeWidth={1.75} aria-hidden="true" />
-              </a>
-
-              <a className="action-pill" href={ROOM_URL} target="_blank" rel="noreferrer">
-                <span>3D Room</span>
                 <ArrowUpRight size={14} strokeWidth={1.75} aria-hidden="true" />
               </a>
             </div>

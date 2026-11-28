@@ -110,7 +110,7 @@ export default function App() {
               <p className="footer-note">
                 &copy; {new Date().getFullYear()} {PROFILE.name}
               </p>
-              <p className="footer-note">Engineered in Malaysia · Cool Slate Bento</p>
+              <p className="footer-note">Built with Antigravity · Hosted on GitHub Pages</p>
             </div>
           </footer>
         </div>

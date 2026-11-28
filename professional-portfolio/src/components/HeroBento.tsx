@@ -9,9 +9,9 @@ export interface HeroBentoProps {
 
 const SNAPSHOT_ITEMS = [
   { label: 'Currently', value: 'Data Engineer & AI Developer · NBDAC, DOSM' },
-  { label: 'Focus', value: 'Dagster ETL · Geospatial · RAG Systems' },
+  { label: 'Focus', value: 'ETL · Geospatial · RAG Systems' },
   { label: 'Education', value: 'MSc Information Technology (UiTM)' },
-  { label: 'Based in', value: 'Malaysia · English & Bahasa Malaysia' },
+  { label: 'Based in', value: 'Kuala Lumpur, Malaysia' },
 ] as const;
 
 export function HeroBento({ copied, onCopyEmail }: HeroBentoProps) {
