@@ -3,7 +3,7 @@
 
   /* Ultra-Subtle Cool Slate / Ice Bento Palette */
   --canvas: #f8fafc;
-  --surface: rgba(255, 255, 255, 0.62);
+  --surface: rgba(255, 255, 255, 0.82);
   --surface-solid: #ffffff;
   --surface-hover: #ffffff;
   --surface-subtle: rgba(15, 23, 42, 0.032);
@@ -13,8 +13,8 @@
   --ink-secondary: #475569;
   --ink-muted: #55657d;
 
-  --border: rgba(15, 23, 42, 0.045);
-  --border-strong: rgba(15, 23, 42, 0.095);
+  --border: rgba(15, 23, 42, 0.07);
+  --border-strong: rgba(15, 23, 42, 0.12);
 
   --shadow-tile: inset 0 1px 0 rgba(255, 255, 255, 0.9);
   --shadow-tile-hover: inset 0 1px 0 rgba(255, 255, 255, 1), 0 4px 16px rgba(15, 23, 42, 0.045);
