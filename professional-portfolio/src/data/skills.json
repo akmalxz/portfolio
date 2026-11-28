@@ -6,8 +6,8 @@
   "status": "NBDAC, DOSM · MSc IT (UiTM)",
   "aboutHeading": "About & Technical Skills",
   "aboutBody": [
-    "Data Engineer and AI Developer specializing in Python-driven ETL orchestration, geospatial analytics, and scalable system architecture.",
-    "Bridges the gap between raw data and actionable insights by engineering pipelines and high-performance portals and systems. Experienced in integrating LLMs and machine learning to automate complex workflows and deliver agentic business intelligence."
+    "I build automated Dagster ETL pipelines, high-speed PostgreSQL warehouses, and interactive geospatial analytics apps.",
+    "At NBDAC (DOSM), I turn multi-million-row national datasets into reliable data products and grounded LLM/RAG assistants."
   ],
   "skillGroups": [
     {
