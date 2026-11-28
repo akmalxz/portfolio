@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowUpRight, Command, Download, Menu } from 'lucide-react';
+import { ArrowUpRight, Command, Download, Menu, Search } from 'lucide-react';
 import { PROFILE } from '../data/portfolio';
 
 const NAV_ITEMS = [
@@ -225,6 +225,9 @@ export function SideNav({ onOpenCommandPalette }: SideNavProps) {
             aria-label="Open command palette"
             title={shortcutTitle}
           >
+            <span className="side-cmd-mobile-icon" aria-hidden="true">
+              <Search size={14} strokeWidth={1.75} />
+            </span>
             <span className="side-cmd-label">Search</span>
             <span className="side-cmd-keys">
               {isApple ? (

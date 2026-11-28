@@ -223,6 +223,10 @@ textarea {
   }
 }
 
+.side-cmd-mobile-icon {
+  display: none;
+}
+
 .side-cmd-keys {
   display: inline-flex;
   align-items: center;
@@ -259,9 +263,9 @@ textarea {
     order: -1;
     border-inline-end: 0;
     border-block-end: 1px solid var(--border);
-    margin-inline: -1rem;
-    padding-inline: 1rem;
-    padding-block: 0.75rem;
+    margin-inline: calc(50% - 50vw);
+    padding-inline: max(1rem, calc(50vw - 50% + 1rem));
+    padding-block: 0.72rem;
     position: sticky;
     inset-block-start: 0;
     z-index: 40;
@@ -274,7 +278,7 @@ textarea {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    gap: 1rem;
+    gap: 0.75rem;
   }
 
   .side-nav-role {
@@ -284,41 +288,53 @@ textarea {
   .side-nav-controls {
     flex-direction: row;
     align-items: center;
-    gap: 0.6rem;
+    gap: 0.5rem;
   }
 
   .menu-button {
     display: inline-flex;
   }
 
+  .site-menu {
+    display: none;
+  }
+
   .site-menu[popover] {
     position: fixed;
     inset: auto;
-    inset-block-start: 3.75rem;
-    inset-block-start: anchor(--menu-button bottom);
+    inset-block-start: 3.65rem;
     inset-inline-end: 1rem;
-    inline-size: min(80dvw, 14.5rem);
+    inline-size: min(82dvw, 15rem);
     max-inline-size: calc(100dvw - 2rem);
     block-size: fit-content;
     max-block-size: calc(100dvh - 5.5rem);
-    margin-block-start: 0.5rem;
-    padding: 0.4rem;
+    margin: 0;
+    margin-block-start: 0.45rem;
+    padding: 0.45rem;
     overflow: auto;
     background-color: var(--surface-solid);
     border: 1px solid var(--border-strong);
     border-radius: var(--radius-md);
-    box-shadow: var(--shadow-tile-hover);
+    box-shadow:
+      0 8px 24px rgba(15, 23, 42, 0.08),
+      0 2px 6px rgba(15, 23, 42, 0.04);
   }
 
-  .site-menu[popover]:is(:popover-open, .\:popover-open) {
+  @supports (top: anchor(bottom)) {
+    .site-menu[popover] {
+      inset-block-start: anchor(--menu-button bottom);
+    }
+  }
+
+  .site-menu:is(:popover-open, .\:popover-open) {
     display: grid;
     gap: 0.15rem;
   }
 
   .site-menu a {
     border-inline-start: 0;
-    padding-block: 0.42rem;
-    padding-inline: 0.7rem;
+    padding-block: 0.48rem;
+    padding-inline: 0.72rem;
     border-radius: var(--radius-sm);
 
     &:hover {
@@ -336,7 +352,12 @@ textarea {
     background-color: var(--surface);
   }
 
+  .side-cmd-mobile-icon {
+    display: inline-flex;
+  }
+
   .side-cmd-label,
+  .side-cmd-keys,
   .side-nav-clock {
     display: none;
   }
